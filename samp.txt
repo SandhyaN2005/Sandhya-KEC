@@ -1,0 +1,11 @@
+ Volume in drive C has no label.
+ Volume Serial Number is E2B4-276E
+
+ Directory of C:\Users\Admin\project1
+
+26-12-2025  21:01    <DIR>          .
+26-12-2025  21:00    <DIR>          ..
+26-12-2025  20:57                 0 a.txt
+26-12-2025  21:01                 0 samp.txt
+               2 File(s)              0 bytes
+               2 Dir(s)  47,887,458,304 bytes free
